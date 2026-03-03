@@ -1,0 +1,3 @@
+Name:Prakash Raj
+Department:AI&ML
+Learning GitHub for academic and intership purpose.
